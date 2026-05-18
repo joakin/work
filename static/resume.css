@@ -3,8 +3,7 @@
   font-style: normal;
   font-display: swap;
   font-weight: 400;
-  src: url("https://cdn.jsdelivr.net/fontsource/fonts/ia-writer-quattro@latest/latin-400-normal.woff2") format("woff2"),
-    url("https://cdn.jsdelivr.net/fontsource/fonts/ia-writer-quattro@latest/latin-400-normal.woff") format("woff");
+  src: url("fonts/ia-writer-quattro/latin-400-normal.woff2") format("woff2");
 }
 
 @font-face {
@@ -12,8 +11,7 @@
   font-style: normal;
   font-display: swap;
   font-weight: 700;
-  src: url("https://cdn.jsdelivr.net/fontsource/fonts/ia-writer-quattro@latest/latin-700-normal.woff2") format("woff2"),
-    url("https://cdn.jsdelivr.net/fontsource/fonts/ia-writer-quattro@latest/latin-700-normal.woff") format("woff");
+  src: url("fonts/ia-writer-quattro/latin-700-normal.woff2") format("woff2");
 }
 
 @font-face {
@@ -21,8 +19,15 @@
   font-style: italic;
   font-display: swap;
   font-weight: 400;
-  src: url("https://cdn.jsdelivr.net/fontsource/fonts/ia-writer-quattro@latest/latin-400-italic.woff2") format("woff2"),
-    url("https://cdn.jsdelivr.net/fontsource/fonts/ia-writer-quattro@latest/latin-400-italic.woff") format("woff");
+  src: url("fonts/ia-writer-quattro/latin-400-italic.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Sono";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 200 800;
+  src: url("fonts/sono/sono-latin-wght-normal.woff2") format("woff2-variations");
 }
 
 :root {
