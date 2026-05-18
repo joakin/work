@@ -14,6 +14,7 @@
   "scripts": {
     "build-html": "./bin/build-html.js",
     "build-pdf": "./bin/build-pdf.js",
-    "build": "npm run build-html && npm run build-pdf"
+    "build": "npm run build-html && npm run build-pdf",
+    "deploy": "git subtree push --prefix static origin gh-pages"
   }
 }
