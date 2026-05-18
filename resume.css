@@ -1,3 +1,30 @@
+@font-face {
+  font-family: "iA Writer Quattro";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url("https://cdn.jsdelivr.net/fontsource/fonts/ia-writer-quattro@latest/latin-400-normal.woff2") format("woff2"),
+    url("https://cdn.jsdelivr.net/fontsource/fonts/ia-writer-quattro@latest/latin-400-normal.woff") format("woff");
+}
+
+@font-face {
+  font-family: "iA Writer Quattro";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src: url("https://cdn.jsdelivr.net/fontsource/fonts/ia-writer-quattro@latest/latin-700-normal.woff2") format("woff2"),
+    url("https://cdn.jsdelivr.net/fontsource/fonts/ia-writer-quattro@latest/latin-700-normal.woff") format("woff");
+}
+
+@font-face {
+  font-family: "iA Writer Quattro";
+  font-style: italic;
+  font-display: swap;
+  font-weight: 400;
+  src: url("https://cdn.jsdelivr.net/fontsource/fonts/ia-writer-quattro@latest/latin-400-italic.woff2") format("woff2"),
+    url("https://cdn.jsdelivr.net/fontsource/fonts/ia-writer-quattro@latest/latin-400-italic.woff") format("woff");
+}
+
 :root {
   --header-bg-border-fg: #f0f0f0;
   --kv-k-color: #aaa;
@@ -17,8 +44,8 @@
 body {
   background-color: white;
   color: #333;
-  font-family: "Libre Franklin", sans-serif;
-  font-size: 16px;
+  font-family: "iA Writer Quattro", sans-serif;
+  font-size: 14px;
   line-height: 1.5;
 }
 
@@ -29,7 +56,14 @@ h4,
 h5,
 h6,
 header {
-  font-family: "Playfair Display", serif;
+  font-family: "iA Writer Quattro", sans-serif;
+}
+
+code,
+kbd,
+pre,
+samp {
+  font-family: "Sono", monospace;
 }
 
 a {
