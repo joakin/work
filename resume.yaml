@@ -38,6 +38,7 @@ work:
         * Updated Electron app building process
         * Updated SASS to modern versions
         * Fixed Typescript not passing type checking by fixing hundreds of errors
+      * Set up a Playwright browser testing harness and added end-to-end coverage for core application workflows
       * Lots of other small features, like a system theme option, and continuous bug fixes
       * Maintenance, support for users and the community
   - employer: Vendr
