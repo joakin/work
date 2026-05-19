@@ -21,23 +21,23 @@ work:
     start: 2024
     position: Senior Software Engineer, Frontend
     what: |
-      Remote. Working as an engineer in a small startup team, building a web and desktop client for a productivity and PKM tool with calendar, tasks and notes. Using Electron, Vue, Typescript, SASS, Prosemirror and OCaml.
+      Remote. Working as an engineer in a small startup team, building a web and desktop client for a productivity and PKM tool with calendar, tasks and notes. Using Electron, Vue, TypeScript, SASS, ProseMirror and OCaml.
 
     details: |
-      * Added a new global search key bind and modal for navigation
-      * Built a new block-based rich text editor with custom types based on Prosemirror. Featuring:
+      * Added a new global search keybinding and modal for navigation
+      * Built a new block-based rich text editor with custom types based on ProseMirror. Featuring:
         * Draggable blocks
         * Block mouse and keyboard selection
         * Custom blocks like tasks, embeds, inline references, callouts, etc
         * Undo/redo
-        * Document synchronization and content reconcilliation
+        * Document synchronization and content reconciliation
         * Custom keyboard shortcuts and actions
-      * Upgraded tooling from deprecated vue-cli to the Vue recommended vite
+      * Upgraded tooling from deprecated Vue CLI to the Vue-recommended Vite
         * Updated codebase to work with ESM
         * Updated testing tooling
         * Updated Electron app building process
         * Updated SASS to modern versions
-        * Fixed Typescript not passing type checking by fixing hundreds of errors
+        * Fixed TypeScript not passing type checking by fixing hundreds of errors
       * Set up a Playwright browser testing harness and added end-to-end coverage for core application workflows
       * Lots of other small features, like a system theme option, and continuous bug fixes
       * Maintenance, support for users and the community
@@ -77,7 +77,7 @@ work:
             to be executed by the team for major projects like the
             [Safety Survey][safesur] and
             [Private Incident Reporting System][pirs]
-          * Led set up of team kanban processes and norms collaboratively and
+          * Led setup of team kanban processes and norms collaboratively and
             codified the norms and processes in our tools and documentation
           * Onboarded and guided several engineers on the team into the company 
             and projects
@@ -137,7 +137,7 @@ work:
             engineering tools and libraries for all product teams in the product
             department
 
-          I set team direction and anual and quarterly goals, hired and managed
+          I set team direction and annual and quarterly goals, hired and managed
           awesome engineers to further Wikimedia's objectives, giving them space
           and trust to work effectively in a complex collaborative remote
           environment.
@@ -237,7 +237,7 @@ work:
       ##### eSearch
 
       Search engine for OHIM, I was involved in creating the single page
-      application using Javascript, CSS3 with LESS, Backbone. This application
+      application using JavaScript, CSS3 with LESS, Backbone. This application
       got to about 25KLOC of code.
 
       * [Read more](http://chimeces.com/projects/2013/01/01/esearch/)
@@ -256,14 +256,14 @@ work:
 
       ##### Activities and responsibilities
 
-      * Javascript development (JS with Backbone)
+      * JavaScript development (JS with Backbone)
       * Interface and interactions design (mockups, design)
       * Web design
       * Front end development. Creation of web applications (css3, html5, js)
       * Cross browser layouts and styles.
       * Training (web technologies)
       * Standardization (style guide, wiki with components and company theme)
-      * Web dev structure and process set up
+      * Web dev structure and process setup
       * Help with Java w/ Spring development.
 
   - employer: CESSER
@@ -272,11 +272,11 @@ work:
     position: Software Engineer, Web Developer
     what: |
       Worked on styles, layouts, themes and JS plugins for client websites
-      that used Drupal (mysql, php).
+      that used Drupal (MySQL, PHP).
     details: |
       * CSS
       * JS, jQuery, and jQuery plugins
-      * Html and PHP templates
+      * HTML and PHP templates
 
   - employer: University of Alicante
     start: 2008
@@ -293,13 +293,13 @@ work:
         * HTML
       * Backend
         * JSP
-        * MySql with JDBC
+        * MySQL with JDBC
       * Ops
         * Linux servers
         * Firefox cli for rendering PDFs
 
       Support for the teaching staff of a masters course, development and
-      mantainance of the website.
+      maintenance of the website.
 
   - employer: Diario Informacion / Newspaper
     start: 2006
