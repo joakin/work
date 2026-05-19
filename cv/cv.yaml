@@ -8,7 +8,7 @@ github: joakin
 
 intro: |
   I am a **Software Engineer** and **Engineering Manager** with more than
-  10 years of industry experience. As an engineer I specialize in *UI web
+  18 years of industry experience. As an engineer I specialize in *UI web
   development*, and have broad experience in the different skills involved in
   effectively producing maintainable software.
 
@@ -19,7 +19,7 @@ intro: |
 work:
   - employer: Routine
     start: 2024
-    position: Senior Software Engineer, Frontend
+    position: Staff Software Engineer, Frontend
     what: |
       Remote. Working as an engineer in a small startup team, building a web and desktop client for a productivity and PKM tool with calendar, tasks and notes. Using Electron, Vue, TypeScript, SASS, ProseMirror and OCaml.
 
@@ -44,7 +44,7 @@ work:
   - employer: Vendr
     start: 2023
     end: 2024
-    position: Senior Software Engineer, Frontend
+    position: Staff Software Engineer, Frontend
     what: |
       Remote. Working in the Activation team as frontend engineer building user interfaces and experiences with Elm, JS and CSS for improving the onboarding experience for new users.
 
