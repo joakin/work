@@ -39,7 +39,7 @@ work:
         * Updated SASS to modern versions
         * Fixed TypeScript not passing type checking by fixing hundreds of errors
       * Set up a Playwright browser testing harness and added end-to-end coverage for core application workflows
-      * Lots of other small features, like a system theme option, and continuous bug fixes
+      * Delivered additional product improvements including system theme support and ongoing bug fixes
       * Maintenance, support for users and the community
   - employer: Vendr
     start: 2023
@@ -56,7 +56,7 @@ work:
       * Implemented a tiered trial system to regulate feature access for free users, incorporating role-based restrictions and organization-specific content visibility.
       * Developed a Buyer Guides feature, complete with pricing tables and visual aids, to assist users in the negotiation and software purchasing process.
       * Designed key UI components, like dropdowns, modals, and a custom data visualization chart.
-      * Led the enhancement of the user interface with subtle animations for a better experience.
+      * Added subtle UI animations to improve navigation feedback and perceived responsiveness.
       * Identified and removed large amounts of unused code, improving maintainability and performance.
 
   - employer: Wikimedia Foundation
@@ -138,7 +138,7 @@ work:
             department
 
           I set team direction and annual and quarterly goals, hired and managed
-          awesome engineers to further Wikimedia's objectives, giving them space
+          engineers to further Wikimedia's objectives, giving them space
           and trust to work effectively in a complex collaborative remote
           environment.
 
@@ -215,15 +215,15 @@ work:
     position: Software Engineer, Web Developer
     what: |
       Remote. Freelance contracting for different clients. JavaScript, HTML
-      & CSS, data visualizations dashboard with d3, web applications.
+      & CSS, data visualizations dashboard with D3, web applications.
     details: |
-      * Data visualizations dashboard with d3
+      * Data visualizations dashboard with D3
       * JS web applications
         * React.js for the view layer
         * Browser applications using npm & browserify
         * Immutable data structures (via mori.js)
         * JS web application architecture & structure
-        * node.js backend APIs
+        * Node.js backend APIs
           * Promises A+ for async (via bluebird.js)
 
   - employer: OHIM
@@ -259,7 +259,7 @@ work:
       * JavaScript development (JS with Backbone)
       * Interface and interactions design (mockups, design)
       * Web design
-      * Front end development. Creation of web applications (css3, html5, js)
+      * Front end development. Creation of web applications (CSS3, HTML5, JS)
       * Cross browser layouts and styles.
       * Training (web technologies)
       * Standardization (style guide, wiki with components and company theme)
@@ -296,7 +296,7 @@ work:
         * MySQL with JDBC
       * Ops
         * Linux servers
-        * Firefox cli for rendering PDFs
+        * Firefox CLI for rendering PDFs
 
       Support for the teaching staff of a masters course, development and
       maintenance of the website.
@@ -311,7 +311,7 @@ work:
 
 edu:
   when: 2003 - 2009
-  what: Computer Science MSc (Ingeniero Superior Informatica)
+  what: Computer Science MSc (Ingeniero Superior Informática)
   who: University of Alicante
 
 languages:
@@ -325,12 +325,8 @@ languages:
       - Excellent oral and written English and conversational skills
 
 other: |
-  Own vehicle.
-
   Available to travel, could consider relocation.
 
   I enjoy computer generated art, compilers and programming languages, UI
   design and development, and exploring new technologies that grow the way we
   think about solving problems.
-
-  I am not afraid of learning new technology, projects and codebases.
