@@ -3,8 +3,8 @@
 const path = require("path");
 const puppeteer = require("puppeteer");
 
-const input = "./static/index.html";
-const output = "./static/resume.pdf";
+const input = "./static/cv/index.html";
+const output = "./static/cv/cv.pdf";
 
 (async () => {
   const browser = await puppeteer.launch();

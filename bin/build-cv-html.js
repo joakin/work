@@ -6,14 +6,14 @@ const ejs = require("ejs");
 const { parse: md } = require("marked");
 
 const root = __dirname + "/../";
-const htmlPath = "static/index.html";
+const htmlPath = "static/cv/index.html";
 
-const data = yaml.load(fs.readFileSync(root + "resume.yaml", "utf8"));
+const data = yaml.load(fs.readFileSync(root + "cv/cv.yaml", "utf8"));
 
 fs.writeFileSync(
   root + htmlPath,
   ejs.render(
-    fs.readFileSync(root + "resume.ejs", "utf8"),
+    fs.readFileSync(root + "cv/cv.ejs", "utf8"),
     Object.assign({ md }, data),
     {}
   )

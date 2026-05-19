@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>CV Joaquin Oltra</title>
+    <meta charset="utf-8" />
+    <link type="text/css" rel="stylesheet" media="all" href="normalize.css" />
+    <link type="text/css" rel="stylesheet" media="all" href="cv.css" />
+    <script>
+      if (window.matchMedia) {
+        var printMediaQuery = window.matchMedia("print");
+        printMediaQuery.addListener(function(mql) {
+          if (mql.matches) {
+            beforePrint();
+          } else {
+            afterPrint();
+          }
+        });
+      } else {
+        // IE, Firefox
+        window.onbeforeprint = openDetails;
+        window.onafterprint = closeDetails;
+      }
+
+      function openDetails() {
+        Array.from(document.querySelectorAll("details")).forEach(e =>
+          e.toggleAttribute("open")
+        );
+      }
+      function closeDetails() {
+        Array.from(document.querySelectorAll("details")).forEach(e =>
+          e.removeAttribute("open")
+        );
+      }
+    </script>
+  </head>
+  <body>
+    <header>
+      <a href="http://chimeces.com/work/cv/">Web</a>
+      ·
+      <a href="http://chimeces.com/work/cv/cv.pdf">PDF</a>
+      ·
+      <a href="http://github.com/joakin/work">Source</a>
+      ·
+      <span>
+        <a href="javascript:openDetails()">Open</a>
+        /
+        <a href="javascript:closeDetails()">Close</a>
+        details
+      </span>
+    </header>
+    <div id="container">
+      <header class="main">
+        <h1>Joaquín Oltra Hernández</h1>
+        <img src="photo.jpg" class="photo" />
+      </header>
+      <section id="personal-information" class="personal-information">
+        <article>
+          <div class="kv phone">
+            <label><img src="./img/github.svg" alt="Github" width="24px" height="24px" /></label>
+            <span><a href="https://github.com/joakin">@joakin</a></span>
+          </div>
+          <div class="kv email">
+            <label>Email</label>
+            <span><a href="mailto:joaquin@chimeces.com">joaquin@chimeces.com</a></span>
+          </div>
+          <div class="kv phone">
+            <label>Phone</label>
+            <span><a href="tel:(0034) 600078947">(0034) 600078947</a></span>
+          </div>
+          <div class="kv location">
+            <label>Location</label>
+            <span>Alicante, Spain</span>
+          </div>
+          <div class="kv timezones">
+            <label>Timezones</label>
+            <span>CET ⋅ ET ⋅ PT</span>
+          </div>
+        </article>
+      </section>
+      <section id="current-situation" class="current-situation">
+        <header>
+          <h2>Summary</h2>
+        </header>
+        <article class="body">
+          <p>I am a <strong>Software Engineer</strong> and <strong>Engineering Manager</strong> with more than
+10 years of industry experience. As an engineer I specialize in <em>UI web
+development</em>, and have broad experience in the different skills involved in
+effectively producing maintainable software.</p>
+<p>As a manager I strive to provide clear direction, trust and autonomy to my
+reports so that they can execute on the team and organization&#39;s objectives
+effectively, while developing professionally and advancing their careers.</p>
+
+        </article>
+      </section>
+      <section id="work-experience" class="work-experience">
+        <header>
+          <h2>Work experience</h2>
+        </header>
+
+        
+          
+          <article
+            id="Routine-2024--Senior_Software_Engineer,_Frontend"
+            class="print-no-break-inside"
+          >
+            <header class="header-3el">
+              <div class="employer">Routine</div>
+              <div class="position">Senior Software Engineer, Frontend</div>
+              <div class="date">2024 - Present</div>
+            </header>
+            
+              <div class="body print-no-break-inside">
+                
+                
+                
+                  <p>Remote. Working as an engineer in a small startup team, building a web and desktop client for a productivity and PKM tool with calendar, tasks and notes. Using Electron, Vue, Typescript, SASS, Prosemirror and OCaml.</p>
+
+                  <ul>
+<li>Added a new global search key bind and modal for navigation</li>
+<li>Built a new block-based rich text editor with custom types based on Prosemirror. Featuring:<ul>
+<li>Draggable blocks</li>
+<li>Block mouse and keyboard selection</li>
+<li>Custom blocks like tasks, embeds, inline references, callouts, etc</li>
+<li>Undo/redo</li>
+<li>Document synchronization and content reconcilliation</li>
+<li>Custom keyboard shortcuts and actions</li>
+</ul>
+</li>
+<li>Upgraded tooling from deprecated vue-cli to the Vue recommended vite<ul>
+<li>Updated codebase to work with ESM</li>
+<li>Updated testing tooling</li>
+<li>Updated Electron app building process</li>
+<li>Updated SASS to modern versions</li>
+<li>Fixed Typescript not passing type checking by fixing hundreds of errors</li>
+</ul>
+</li>
+<li>Set up a Playwright browser testing harness and added end-to-end coverage for core application workflows</li>
+<li>Lots of other small features, like a system theme option, and continuous bug fixes</li>
+<li>Maintenance, support for users and the community</li>
+</ul>
+
+                
+              </div>
+            
+          </article>
+        
+          
+          <article
+            id="Vendr-2023-2024-Senior_Software_Engineer,_Frontend"
+            class="print-no-break-inside"
+          >
+            <header class="header-3el">
+              <div class="employer">Vendr</div>
+              <div class="position">Senior Software Engineer, Frontend</div>
+              <div class="date">2023 - 2024</div>
+            </header>
+            
+              <div class="body print-no-break-inside">
+                
+                
+                
+                  <p>Remote. Working in the Activation team as frontend engineer building user interfaces and experiences with Elm, JS and CSS for improving the onboarding experience for new users.</p>
+
+                  <ul>
+<li>Authored technical plans for product goals defining API contracts and team tasks.</li>
+<li>Overhauled main navigation to be collapsible and mobile-friendly with smooth animations.</li>
+<li>Developed a user-friendly, step-by-step account setup and onboarding process.</li>
+<li>Built an onboarding guide with real-time alerts to help users navigate the product.</li>
+<li>Implemented a tiered trial system to regulate feature access for free users, incorporating role-based restrictions and organization-specific content visibility.</li>
+<li>Developed a Buyer Guides feature, complete with pricing tables and visual aids, to assist users in the negotiation and software purchasing process.</li>
+<li>Designed key UI components, like dropdowns, modals, and a custom data visualization chart.</li>
+<li>Led the enhancement of the user interface with subtle animations for a better experience.</li>
+<li>Identified and removed large amounts of unused code, improving maintainability and performance.</li>
+</ul>
+
+                
+              </div>
+            
+          </article>
+        
+          
+          <article
+            id="Wikimedia_Foundation-2014-2023-"
+            class=""
+          >
+            <header class="header-3el">
+              <div class="employer">Wikimedia Foundation</div>
+              <div class="position"></div>
+              <div class="date">2014 - 2023</div>
+            </header>
+            
+              <div class="body print-no-break-inside">
+                
+                  <h3>
+                    Staff Software Engineer, Tech lead
+                    <span class="date">2021 - 2023</span>
+                  </h3>
+                
+                
+                
+                  <p>Remote. Working in the <a href="https://www.mediawiki.org/wiki/Trust_and_Safety_Tools">Trust and Safety Tools</a> team as the
+tech lead and software engineer.</p>
+
+                  <ul>
+<li>Defined project scope, performed technical feasibility research and
+worked with product manager, designer, and other stakeholders on
+defining and detailing the project into actionable technical work
+to be executed by the team for major projects like the
+<a href="https://meta.wikimedia.org/wiki/Community_Safety">Safety Survey</a> and
+<a href="https://meta.wikimedia.org/wiki/Private_Incident_Reporting_System">Private Incident Reporting System</a></li>
+<li>Led set up of team kanban processes and norms collaboratively and
+codified the norms and processes in our tools and documentation</li>
+<li>Onboarded and guided several engineers on the team into the company 
+and projects</li>
+<li>Developed several features for MediaWiki&#39;s QuickSurveys extension
+and trained engineers on deployment procedures for configuring,
+enabling and disabling surveys</li>
+</ul>
+
+                
+              </div>
+            
+              <div class="body print-no-break-inside">
+                
+                  <h3>
+                    Staff Developer Advocate
+                    <span class="date">2020 - 2021</span>
+                  </h3>
+                
+                
+                
+                  <p>Remote. Working in the <a href="https://www.mediawiki.org/wiki/Developer_Advocacy">Developer Advocacy team</a> in support of
+the <a href="https://www.mediawiki.org/wiki/Wikimedia_Cloud_Services_team">Cloud Services team</a> and tool developer community.</p>
+
+                  <ul>
+<li>Designed and conducted the <a href="https://meta.wikimedia.org/wiki/Coolest_Tool_Award/2020">2020 Coolest Tool Award</a> online
+event jointly with community members, coordinating the event
+committee, and helping produce and run the event</li>
+<li>Conducted, analyzed and published the <a href="https://meta.wikimedia.org/wiki/Research:Cloud_Services_Annual_Survey">Cloud Services Annual
+Survey</a> 2019 and 2020, to understand our technical users and
+inform the teams&#39; annual planning processes</li>
+<li>Analyzed research, and produced a prioritized list of
+communities for outreach based on data, and run an outreach workshop
+about <a href="https://meta.wikimedia.org/wiki/Small_wiki_toolkits/South_Asia/Workshops#Bots_workshop">bot development</a> with Python</li>
+<li>Supported the Cloud Services teams projects, like deploying a new
+cluster of databases to replace the existing one, by providing
+<a href="https://wikitech.wikimedia.org/wiki/News/Wiki_Replicas_2020_Redesign">technical documentation</a> and code examples, and
+communicating and supporting the communities through the process</li>
+</ul>
+
+                
+              </div>
+            
+              <div class="body print-no-break-inside">
+                
+                  <h3>
+                    Software Engineering Manager
+                    <span class="date">2018 - 2020</span>
+                  </h3>
+                
+                
+                
+                  <details>
+                    <summary>Details</summary>
+                    <p>Remote. Manager of the <a href="https://www.mediawiki.org/wiki/Wikimedia_Product/Wikimedia_Product_Infrastructure_team">Wikimedia Product
+Infrastructure</a>
+team.</p>
+
+                    <ul>
+<li>Built <a href="https://www.mediawiki.org/wiki/Page_Content_Service">REST APIs</a> used by the native apps teams and the web
+teams serving 1.5 billion unique devices serving 2 billion requests
+monthly</li>
+<li>Maintained a variety of backend components providing features such
+as <a href="https://www.mediawiki.org/wiki/Reading/Reading_List_Service">reading lists</a>, <a href="https://www.mediawiki.org/wiki/Proton">PDF rendering</a>, and the <a href="https://www.mediawiki.org/wiki/Wikimedia_Maps">Wikipedia
+Maps infrastructure</a></li>
+<li>Planned and resourced an <a href="https://meta.wikimedia.org/wiki/Wikimedia_Foundation_Annual_Plan/2018-2019/Audiences#Outcome_3:_Data_collection">effort</a> to provide better data
+engineering tools and libraries for all product teams in the product
+department</li>
+</ul>
+<p>I set team direction and anual and quarterly goals, hired and managed
+awesome engineers to further Wikimedia&#39;s objectives, giving them space
+and trust to work effectively in a complex collaborative remote
+environment.</p>
+
+                  </details>
+                
+              </div>
+            
+              <div class="body print-no-break-inside">
+                
+                  <h3>
+                    Senior Software Engineer
+                    <span class="date">2016 - 2018</span>
+                  </h3>
+                
+                
+                
+                  <details>
+                    <summary>Details</summary>
+                    <p>Remote. Worked on the <a href="https://www.mediawiki.org/wiki/Readers/Web/Team">Mobile Web team</a> doing JavaScript, CSS
+and MediaWiki PHP programming for the mobile Wikipedia websites which
+powers the user experience of ~60% of Wikipedia&#39;s traffic (<a href="https://stats.wikimedia.org/v2/#/all-projects/reading/total-page-views/normal%7Cbar%7C2-year%7Caccess~mobile-web%7Cmonthly">9.5
+billion monthly pageviews</a> on <a href="https://stats.wikimedia.org/v2/#/all-wikipedia-projects/reading/unique-devices/normal%7Cline%7C2-year%7C~total%7Cmonthly">1.5 billion monthly unique
+devices</a>).</p>
+
+                    <p>Produced performance research and <a href="http://chimeces.com/loot-content-analysis/">analysis</a> of the content and
+website loading which <a href="https://www.youtube.com/watch?v=SOMN8Q__iiE">informed</a> several high impact
+projects, like <a href="https://blog.wikimedia.org/2016/09/19/mobile-web-improvements/">lazy loading images</a> and <a href="https://www.mediawiki.org/wiki/Reading/Web/Projects/Performance/Lazy_loading_references">references</a>.</p>
+<p>Worked on <a href="https://www.mediawiki.org/wiki/Page_Previews">Page previews</a> ( <a href="https://blog.wikimedia.org/2018/05/09/page-previews-documentation/">1</a> ), providing <a href="https://blog.wikimedia.org/2018/04/17/wikipedia-page-previews/">link previews
+for Desktop Wikipedia</a> improving the reading experience for 1.5
+billion unique devices serving 2 billion requests monthly.</p>
+<p>Led and planned <a href="https://www.mediawiki.org/wiki/Reading/Web/Projects/Invest_in_the_MobileFrontend_%26_MinervaNeue_frontend_architecture">technical improvement projects</a> to reduce debt
+and modernize the codebase while working on Product&#39;s goals.</p>
+
+                  </details>
+                
+              </div>
+            
+              <div class="body print-no-break-inside">
+                
+                  <h3>
+                    Software Engineer
+                    <span class="date">2014 - 2016</span>
+                  </h3>
+                
+                
+                
+                  <details>
+                    <summary>Details</summary>
+                    <p>Remote. Worked on the <a href="https://www.mediawiki.org/wiki/Readers/Web/Team">Mobile Web team</a> doing JavaScript, CSS
+and MediaWiki PHP programming for the mobile Wikipedia websites which
+powers the user experience of ~60% of Wikipedia&#39;s traffic (<a href="https://stats.wikimedia.org/v2/#/all-projects/reading/total-page-views/normal%7Cbar%7C2-year%7Caccess~mobile-web%7Cmonthly">9.5
+billion monthly pageviews</a> on <a href="https://stats.wikimedia.org/v2/#/all-wikipedia-projects/reading/unique-devices/normal%7Cline%7C2-year%7C~total%7Cmonthly">1.5 billion monthly unique
+devices</a>).</p>
+
+                    <p>Built several additional projects including a <a href="https://www.mediawiki.org/wiki/Extension:QuickSurveys">Survey</a> feature for
+MediaWiki, public and private reading lists.</p>
+<p>Participated in a <a href="https://www.mediawiki.org/wiki/Reading/Mexico_Readers_Research">generative research project</a> on emergent
+countries quickly <a href="https://www.mediawiki.org/wiki/Reading/Web/Projects/New_Readers_2016-17_Q2">building several prototypes</a> to test ideas out
+with users, and participating in the interview process and information
+analysis.</p>
+
+                  </details>
+                
+              </div>
+            
+          </article>
+        
+          
+          <article
+            id="Freelance-2013-2014-Software_Engineer,_Web_Developer"
+            class="print-no-break-inside"
+          >
+            <header class="header-3el">
+              <div class="employer">Freelance</div>
+              <div class="position">Software Engineer, Web Developer</div>
+              <div class="date">2013 - 2014</div>
+            </header>
+            
+              <div class="body print-no-break-inside">
+                
+                
+                
+                  <details>
+                    <summary>Details</summary>
+                    <p>Remote. Freelance contracting for different clients. JavaScript, HTML
+&amp; CSS, data visualizations dashboard with d3, web applications.</p>
+
+                    <ul>
+<li>Data visualizations dashboard with d3</li>
+<li>JS web applications<ul>
+<li>React.js for the view layer</li>
+<li>Browser applications using npm &amp; browserify</li>
+<li>Immutable data structures (via mori.js)</li>
+<li>JS web application architecture &amp; structure</li>
+<li>node.js backend APIs<ul>
+<li>Promises A+ for async (via bluebird.js)</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+
+                  </details>
+                
+              </div>
+            
+          </article>
+        
+          
+          <article
+            id="OHIM-2010-2013-Senior_Software_Engineer"
+            class="print-no-break-inside"
+          >
+            <header class="header-3el">
+              <div class="employer">OHIM</div>
+              <div class="position">Senior Software Engineer</div>
+              <div class="date">2010 - 2013</div>
+            </header>
+            
+              <div class="body print-no-break-inside">
+                
+                
+                
+                  <details>
+                    <summary>Details</summary>
+                    <p>Built a frontend team and worked on OHIM eSearch (JS web application) and
+the new OHIM Website (public site and suite of web tools).</p>
+
+                    <h5>eSearch</h5>
+<p>Search engine for OHIM, I was involved in creating the single page
+application using Javascript, CSS3 with LESS, Backbone. This application
+got to about 25KLOC of code.</p>
+<ul>
+<li><a href="http://chimeces.com/projects/2013/01/01/esearch/">Read more</a></li>
+<li><a href="https://oami.europa.eu/eSearch/">Website</a></li>
+</ul>
+<h5>New OHIM website and suite of tools</h5>
+<p>New site and group of web tools, full redesign and layout using semantic
+HTML and modern CSS3 while maintaining graceful degradation and
+implementing responsive design. Implemented a wiki and style guide with
+live components and docs and different themes with a corporate framework
+to be used as a base in the site and tools.</p>
+<ul>
+<li><a href="http://chimeces.com/projects/2013/05/01/ohim-website/">Read more</a></li>
+<li><a href="https://oami.europa.eu/ohimportal/en/">Website</a></li>
+</ul>
+<h5>Activities and responsibilities</h5>
+<ul>
+<li>Javascript development (JS with Backbone)</li>
+<li>Interface and interactions design (mockups, design)</li>
+<li>Web design</li>
+<li>Front end development. Creation of web applications (css3, html5, js)</li>
+<li>Cross browser layouts and styles.</li>
+<li>Training (web technologies)</li>
+<li>Standardization (style guide, wiki with components and company theme)</li>
+<li>Web dev structure and process set up</li>
+<li>Help with Java w/ Spring development.</li>
+</ul>
+
+                  </details>
+                
+              </div>
+            
+          </article>
+        
+          
+          <article
+            id="CESSER-2010-2010-Software_Engineer,_Web_Developer"
+            class="print-no-break-inside"
+          >
+            <header class="header-3el">
+              <div class="employer">CESSER</div>
+              <div class="position">Software Engineer, Web Developer</div>
+              <div class="date">2010 - 2010</div>
+            </header>
+            
+              <div class="body print-no-break-inside">
+                
+                
+                
+                  <details>
+                    <summary>Details</summary>
+                    <p>Worked on styles, layouts, themes and JS plugins for client websites
+that used Drupal (mysql, php).</p>
+
+                    <ul>
+<li>CSS</li>
+<li>JS, jQuery, and jQuery plugins</li>
+<li>Html and PHP templates</li>
+</ul>
+
+                  </details>
+                
+              </div>
+            
+          </article>
+        
+          
+          <article
+            id="University_of_Alicante-2008-2010-Software_Engineer,_Web_Developer"
+            class="print-no-break-inside"
+          >
+            <header class="header-3el">
+              <div class="employer">University of Alicante</div>
+              <div class="position">Software Engineer, Web Developer</div>
+              <div class="date">2008 - 2010</div>
+            </header>
+            
+              <div class="body print-no-break-inside">
+                
+                
+                
+                  <details>
+                    <summary>Details</summary>
+                    <p>Design and development of a browser application to create, layout and
+fill magazines, and generating a print version of them in PDF.</p>
+
+                    <ul>
+<li>Web design and interaction</li>
+<li>Frontend<ul>
+<li>JS, jQuery</li>
+<li>CSS</li>
+<li>HTML</li>
+</ul>
+</li>
+<li>Backend<ul>
+<li>JSP</li>
+<li>MySql with JDBC</li>
+</ul>
+</li>
+<li>Ops<ul>
+<li>Linux servers</li>
+<li>Firefox cli for rendering PDFs</li>
+</ul>
+</li>
+</ul>
+<p>Support for the teaching staff of a masters course, development and
+mantainance of the website.</p>
+
+                  </details>
+                
+              </div>
+            
+          </article>
+        
+          
+          <article
+            id="Diario_Informacion_/_Newspaper-2006-2008-Systems_Administrator"
+            class="print-no-break-inside"
+          >
+            <header class="header-3el">
+              <div class="employer">Diario Informacion / Newspaper</div>
+              <div class="position">Systems Administrator</div>
+              <div class="date">2006 - 2008</div>
+            </header>
+            
+              <div class="body print-no-break-inside">
+                
+                
+                
+                  <details>
+                    <summary>Details</summary>
+                    <p>Windows, Linux and OS X user machines and servers, network infrastructure
+and customer support (editors and journalists).</p>
+
+                    
+                  </details>
+                
+              </div>
+            
+          </article>
+        
+      </section>
+      <section id="education" class="education print-no-break-inside">
+        <header>
+          <h2>Education</h2>
+        </header>
+        <article class="header-3el">
+          <div class="from">University of Alicante</div>
+          <div class="title">Computer Science MSc (Ingeniero Superior Informatica)</div>
+          <div class="date">2003 - 2009</div>
+        </article>
+      </section>
+      <section id="languages" class="languages print-no-break-inside">
+        <header>
+          <h2>Languages</h2>
+        </header>
+        
+          <div class="header-3el">
+            <div class="name">Spanish</div>
+            <div class="level">Native speaker</div>
+            
+          </div>
+        
+          <div class="header-3el">
+            <div class="name">English</div>
+            <div class="level">Proficient (C1)</div>
+            
+              <div>
+                 CAE (Certificate in Advanced English)<br />
+                 FCE<br />
+                 Excellent oral and written English and conversational skills<br />
+                
+              </div>
+            
+          </div>
+        
+      </section>
+      <section id="other" class="other print-no-break-inside">
+        <header>
+          <h2>Additional information</h2>
+        </header>
+        <article class="body">
+          <p>Own vehicle.</p>
+<p>Available to travel, could consider relocation.</p>
+<p>I enjoy computer generated art, compilers and programming languages, UI
+design and development, and exploring new technologies that grow the way we
+think about solving problems.</p>
+<p>I am not afraid of learning new technology, projects and codebases.</p>
+
+        </article>
+      </section>
+    </div>
+    <footer class="print-no-break-inside">
+      <p>
+        This CV was generated from YAML, HTML, JS and CSS using Node.js and
+        is open source.
+      </p>
+      <p>
+        To learn more visit the online version at
+        <a href="http://chimeces.com/work/cv/">chimeces.com/work/cv</a> or check
+        the underlying source at the
+        <a href="http://github.com/joakin/work">GitHub repo</a>.
+      </p>
+    </footer>
+  </body>
+</html>
