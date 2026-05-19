@@ -9,7 +9,7 @@
     "ejs": "^3.1.6",
     "js-yaml": "^4.1.1",
     "marked": "^18.0.4",
-    "puppeteer": "^24.5.0"
+    "puppeteer": "^25.0.4"
   },
   "scripts": {
     "build-cv-html": "./bin/build-cv-html.js",
