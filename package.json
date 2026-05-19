@@ -2,19 +2,24 @@
   "name": "work",
   "version": "0.0.0",
   "description": "Joaquin Oltra professional experience, CV, and resumes",
-  "main": "index.js",
+  "type": "module",
   "author": "Joaquin Oltra",
   "license": "GPLv3",
   "devDependencies": {
+    "@types/ejs": "^3.1.5",
+    "@types/js-yaml": "^4.0.9",
+    "@types/node": "^25.9.0",
     "ejs": "^5.0.2",
     "js-yaml": "^4.1.1",
     "marked": "^18.0.4",
-    "puppeteer": "^25.0.4"
+    "puppeteer": "^25.0.4",
+    "typescript": "^6.0.3"
   },
   "scripts": {
-    "build-cv-html": "./bin/build-cv-html.js",
-    "build-cv-pdf": "./bin/build-cv-pdf.js",
-    "build-cv": "npm run build-cv-html && npm run build-cv-pdf",
+    "typecheck": "tsc --noEmit",
+    "build-cv-html": "node ./bin/build-cv-html.ts",
+    "build-cv-pdf": "node ./bin/build-cv-pdf.ts",
+    "build-cv": "npm run typecheck && npm run build-cv-html && npm run build-cv-pdf",
     "build": "npm run build-cv",
     "deploy": "git subtree push --prefix static origin gh-pages"
   }

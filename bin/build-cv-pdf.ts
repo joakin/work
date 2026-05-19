@@ -1,15 +1,16 @@
 #!/usr/bin/env node
 
-const path = require("path");
-const puppeteer = require("puppeteer");
+import { resolve } from "node:path";
+
+import puppeteer from "puppeteer";
 
 const input = "./static/cv/index.html";
 const output = "./static/cv/cv.pdf";
 
-(async () => {
+async function buildPdf(): Promise<void> {
   const browser = await puppeteer.launch();
   const page = await browser.newPage();
-  await page.goto(`file://${path.resolve(input)}`, {
+  await page.goto(`file://${resolve(input)}`, {
     waitUntil: "networkidle0"
   });
   await page.pdf({
@@ -26,4 +27,6 @@ const output = "./static/cv/cv.pdf";
   });
 
   await browser.close();
-})();
+}
+
+await buildPdf();
