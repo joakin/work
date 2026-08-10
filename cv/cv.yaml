@@ -8,40 +8,31 @@ github: joakin
 
 intro: |
   I am a **Software Engineer** and **Engineering Manager** with more than
-  18 years of industry experience. As an engineer I specialize in *UI web
-  development*, and have broad experience in the different skills involved in
-  effectively producing maintainable software.
+  15 years of industry experience.
+  As an engineer, I build thoughtful user experiences and the technical
+  foundations behind reliable, maintainable software.
 
   As a manager I strive to provide clear direction, trust and autonomy to my
   reports so that they can execute on the team and organization's objectives
   effectively, while developing professionally and advancing their careers.
 
 work:
-  - employer: Routine
+  - employer: Routine (YC W21)
     start: 2024
+    end: 2026
     position: Staff Software Engineer, Frontend
     what: |
-      Remote. Working as an engineer in a small startup team, building a web and desktop client for a productivity and PKM tool with calendar, tasks and notes. Using Electron, Vue, TypeScript, SASS, ProseMirror and OCaml.
+      Remote. Engineer on a small startup team building a web and desktop productivity and personal knowledge-management application with calendar, tasks, notes, and AI capabilities. Worked across Vue, TypeScript, Electron, ProseMirror, SASS, and OCaml.
 
     details: |
-      * Added a new global search keybinding and modal for navigation
-      * Built a new block-based rich text editor with custom types based on ProseMirror. Featuring:
-        * Draggable blocks
-        * Block mouse and keyboard selection
-        * Custom blocks like tasks, embeds, inline references, callouts, etc
-        * Undo/redo
-        * Document synchronization and content reconciliation
-        * Custom keyboard shortcuts and actions
-      * Upgraded tooling from deprecated Vue CLI to the Vue-recommended Vite
-        * Updated codebase to work with ESM
-        * Updated testing tooling
-        * Updated Electron app building process
-        * Updated SASS to modern versions
-        * Fixed TypeScript not passing type checking by fixing hundreds of errors
-      * Set up a Playwright browser testing harness and added end-to-end coverage for core application workflows
-      * Delivered additional product improvements including system theme support and ongoing bug fixes
-      * Maintenance, support for users and the community
-  - employer: Vendr
+      * Developed a Streamable HTTP MCP server connecting the Routine application to AI clients, and upgraded it to the stateless v2 protocol.
+      * Built a block-based rich-text editor on ProseMirror, supporting draggable and selectable blocks, custom content types such as tasks, embeds, inline references, and callouts, plus undo/redo, document synchronization, and custom commands.
+      * Built a comprehensive Playwright-based framework for browser and visual-regression testing, with test coverage for user flows and QA tests, instructions for developers and agents, and continuous-integration checks.
+      * Improved TypeScript type safety, replacing unsafe type assertions with strong types, runtime validation, and explicit parsing at system boundaries across the application.
+      * Expanded core product workflows by improving editor references and search, graph and canvas interactions, AI assistant and agent automation flows, task management, and AI conversation UX.
+      * Improved desktop reliability by adding Sentry error reporting, fixing source-map uploads, and improving macOS packaging and signing.
+      * Modernized the frontend and desktop toolchain by migrating from Vue CLI to Vite and ESM while updating testing, Electron builds, and SASS and resolving hundreds of TypeScript errors.
+  - employer: Vendr (YC S19)
     start: 2023
     end: 2024
     position: Staff Software Engineer, Frontend
