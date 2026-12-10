@@ -3,43 +3,29 @@
   <head>
     <title>CV Joaquin Oltra</title>
     <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link type="text/css" rel="stylesheet" media="all" href="normalize.css" />
     <link type="text/css" rel="stylesheet" media="all" href="cv.css" />
     <script>
-      if (window.matchMedia) {
-        var printMediaQuery = window.matchMedia("print");
-        printMediaQuery.addListener(function(mql) {
-          if (mql.matches) {
-            beforePrint();
-          } else {
-            afterPrint();
-          }
-        });
-      } else {
-        // IE, Firefox
-        window.onbeforeprint = openDetails;
-        window.onafterprint = closeDetails;
-      }
-
       function openDetails() {
-        Array.from(document.querySelectorAll("details")).forEach(e =>
-          e.toggleAttribute("open")
-        );
+        document.querySelectorAll("details").forEach(e => {
+          e.open = true;
+        });
       }
       function closeDetails() {
-        Array.from(document.querySelectorAll("details")).forEach(e =>
-          e.removeAttribute("open")
-        );
+        document.querySelectorAll("details").forEach(e => {
+          e.open = false;
+        });
       }
     </script>
   </head>
   <body>
     <header>
-      <a href="http://chimeces.com/work/cv/">Web</a>
+      <a href="https://chimeces.com/work/cv/">Web</a>
       ·
-      <a href="http://chimeces.com/work/cv/cv.pdf">PDF</a>
+      <a href="https://chimeces.com/work/cv/cv.pdf">PDF</a>
       ·
-      <a href="http://github.com/joakin/work">Source</a>
+      <a href="https://github.com/joakin/work">Source</a>
       ·
       <span>
         <a href="javascript:openDetails()">Open</a>
@@ -51,11 +37,11 @@
     <div id="container">
       <header class="main">
         <h1><%= fullName %></h1>
-        <img src="<%= photo %>" class="photo" />
+        <img src="<%= photo %>" alt="<%= fullName %>" class="photo" />
       </header>
       <section id="personal-information" class="personal-information">
         <article>
-          <div class="kv phone">
+          <div class="kv github">
             <label><img src="./img/github.svg" alt="Github" width="24px" height="24px" /></label>
             <span><a href="https://github.com/<%= github %>">@<%= github %></a></span>
           </div>
@@ -171,14 +157,14 @@
     </div>
     <footer class="print-no-break-inside">
       <p>
-        This CV was generated from YAML, HTML, JS and CSS using Node.js and
-        is open source.
+        This CV was generated from YAML, HTML, TypeScript and CSS using Node.js
+        and is open source.
       </p>
       <p>
         To learn more visit the online version at
-        <a href="http://chimeces.com/work/cv/">chimeces.com/work/cv</a> or check
+        <a href="https://chimeces.com/work/cv/">chimeces.com/work/cv</a> or check
         the underlying source at the
-        <a href="http://github.com/joakin/work">GitHub repo</a>.
+        <a href="https://github.com/joakin/work">GitHub repo</a>.
       </p>
     </footer>
   </body>
