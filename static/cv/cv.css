@@ -123,8 +123,6 @@ body>header>* {
   display: flex;
 }
 
-.kv>* {}
-
 .kv>* {
   padding: 4px 10px;
 }
@@ -160,8 +158,6 @@ body>header>* {
   justify-content: space-between;
   margin: 0 0 3em 0;
 }
-
-#container>header>* {}
 
 #container>header img.photo {
   width: 100px;
@@ -252,68 +248,6 @@ details summary {
 
 .personal-information article {
   columns: 2 260px;
-}
-
-.tech .table-headers {
-  display: flex;
-  justify-content: space-evenly;
-}
-
-.tech .table {
-  font-size: 0.8em;
-}
-
-.tech .table h4 {
-  background-color: var(--header-bg-border-fg);
-  margin: 1em 0 0.3em;
-  padding: 0.3em;
-}
-
-.tech .table-headers>div {
-  width: calc(100% / 6);
-  text-align: center;
-}
-
-.tech .table-headers>div>* {
-  display: block;
-}
-
-.tech .table-headers>div>span:first-child {}
-
-.tech .table-headers>div>span:last-child {
-  font-size: 0.5em;
-}
-
-.tech .tech-row {
-  display: flex;
-}
-
-.tech .tech-row .name {
-  width: calc(100% / 6);
-  padding: 0.1em 0.5em;
-}
-
-.tech .tech-row .level {
-  width: calc(100% * 5 / 6);
-  display: flex;
-  align-items: center;
-}
-
-.tech .tech-row .level-line {
-  --0-width: 8px;
-  margin-left: calc(100% / 5 / 2 - var(--0-width) / 2);
-  width: calc(100% / 5 * (var(--level) - 1) + var(--0-width));
-  height: 4px;
-  background: var(--header-bg-border-fg) linear-gradient(90deg,
-      hsl(calc(10 + var(--level) * 35), 50%, 96%),
-      hsl(calc(10 + var(--level) * 35), 70%, 70%));
-  border-radius: 2px;
-}
-
-.side-projects .header-3el .link a {
-  text-decoration: none;
-  font-style: normal;
-  border: none;
 }
 
 footer {
