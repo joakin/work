@@ -99,12 +99,7 @@
                     <span class="date"><%= job.start %> - <%= job.end ?? 'Present' %></span>
                   </h3>
                 <% } %>
-                <% 
-                let hideAfter = 6;
-                function isOldJob(job) { return job.end && job.end <= (new Date()).getFullYear() - hideAfter; }
-                let isOld = isOldJob(job);
-                %>
-                <% if (!isOld) { %>
+                <% if (!job.collapsed) { %>
                   <%- job.what ? md(job.what) : '' %>
                   <%- job.details ? md(job.details) : '' %>
                 <% } else if (job.what || job.details) { %>

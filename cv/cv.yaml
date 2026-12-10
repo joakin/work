@@ -186,6 +186,7 @@ work:
       - start: 2014
         end: 2016
         position: Software Engineer
+        collapsed: true
         what: |
           Remote. Worked on the [Mobile Web team][moweb] doing JavaScript, CSS
           and MediaWiki PHP programming for the mobile Wikipedia websites which
@@ -213,6 +214,7 @@ work:
     start: 2013
     end: 2014
     position: Software Engineer, Web Developer
+    collapsed: true
     what: |
       Remote. Freelance contracting for different clients. JavaScript, HTML
       & CSS, data visualizations dashboard with D3, web applications.
@@ -230,6 +232,7 @@ work:
     start: 2010
     end: 2013
     position: Senior Software Engineer
+    collapsed: true
     what: |
       Built a frontend team and worked on OHIM eSearch (JS web application) and
       the new OHIM Website (public site and suite of web tools).
@@ -270,6 +273,7 @@ work:
     start: 2010
     end: 2010
     position: Software Engineer, Web Developer
+    collapsed: true
     what: |
       Worked on styles, layouts, themes and JS plugins for client websites
       that used Drupal (MySQL, PHP).
@@ -282,6 +286,7 @@ work:
     start: 2008
     end: 2010
     position: Software Engineer, Web Developer
+    collapsed: true
     what: |
       Design and development of a browser application to create, layout and
       fill magazines, and generating a print version of them in PDF.
@@ -305,6 +310,7 @@ work:
     start: 2006
     end: 2008
     position: Systems Administrator
+    collapsed: true
     what: |
       Windows, Linux and OS X user machines and servers, network infrastructure
       and customer support (editors and journalists).
