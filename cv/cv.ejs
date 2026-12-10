@@ -22,12 +22,12 @@
   <body>
     <header>
       <a href="https://chimeces.com/work/cv/">Web</a>
-      ·
-      <a href="https://chimeces.com/work/cv/cv.pdf">PDF</a>
-      ·
+      <span class="sep">·</span>
+      <a href="cv.pdf">PDF</a>
+      <span class="sep">·</span>
       <a href="https://github.com/joakin/work">Source</a>
-      ·
-      <span>
+      <span class="sep">·</span>
+      <span class="details-controls">
         <a href="javascript:openDetails()">Open</a>
         /
         <a href="javascript:closeDetails()">Close</a>
@@ -42,9 +42,15 @@
       <section id="personal-information" class="personal-information">
         <article>
           <div class="kv github">
-            <label><img src="./img/github.svg" alt="Github" width="24px" height="24px" /></label>
+            <label><img src="./img/github.svg" alt="GitHub" width="20" height="20" /></label>
             <span><a href="https://github.com/<%= github %>">@<%= github %></a></span>
           </div>
+          <% if (typeof website !== 'undefined' && website) { %>
+            <div class="kv website">
+              <label>Website</label>
+              <span><a href="https://<%= website %>"><%= website %></a></span>
+            </div>
+          <% } %>
           <div class="kv email">
             <label>Email</label>
             <span><a href="mailto:<%= email %>"><%= email %></a></span>
@@ -71,84 +77,160 @@
           <%- md(intro) %>
         </article>
       </section>
-      <section id="work-experience" class="work-experience">
+
+      <%
+      let eduParts = edu.when.split(/\s*[-–]\s*/);
+      let eduStart = eduParts[0];
+      let eduEnd = eduParts[1];
+      %>
+
+      <section id="experience" class="experience">
         <header>
-          <h2>Work experience</h2>
+          <h2>Experience</h2>
         </header>
 
-        <% work.forEach(function(job) { %>
-          <%
-          let start = job.start ?? job?.positions?.[job?.positions.length - 1]?.start;
-          let end = job.end ?? job?.positions?.[0]?.end;
-          let jobs = job.positions ?? [job];
-          %>
-          <article
-            id="<%= `${job.employer}-${start}-${end ?? ''}-${job.position ?? ''}`.replace(/ /g, '_') %>"
-            class="<%= jobs.length === 1 ? 'print-no-break-inside' : '' %>"
-          >
-            <header class="header-3el">
-              <div class="employer"><%= job.employer %></div>
-              <div class="position"><%= job.position ?? "" %></div>
-              <div class="date"><%= start %> - <%= end ?? 'Present' %></div>
-            </header>
-            <% jobs.forEach((job) => { %>
-              <div class="body print-no-break-inside">
-                <% if (jobs.length > 1) { %>
-                  <h3>
-                    <%= job.position %>
-                    <span class="date"><%= job.start %> - <%= job.end ?? 'Present' %></span>
-                  </h3>
-                <% } %>
-                <% if (!job.collapsed) { %>
-                  <%- job.what ? md(job.what) : '' %>
-                  <%- job.details ? md(job.details) : '' %>
-                <% } else if (job.what || job.details) { %>
-                  <details>
-                    <summary>Details</summary>
-                    <%- job.what ? md(job.what) : '' %>
-                    <%- job.details ? md(job.details) : '' %>
-                  </details>
+        <div class="timeline">
+          <% work.forEach(function(job) { %>
+            <%
+            let start = job.start ?? job?.positions?.[job?.positions.length - 1]?.start;
+            let end = job.end ?? job?.positions?.[0]?.end;
+            let jobs = job.positions ?? [job];
+            let isMultiRole = jobs.length > 1;
+            let allCollapsed = jobs.every((j) => Boolean(j.collapsed));
+            %>
+
+            <% if (isMultiRole) { %>
+              <div
+                id="<%= `${job.employer}-${start}-${end ?? ''}`.replace(/ /g, '_') %>"
+                class="timeline-item timeline-item--company timeline-item--group-head"
+              >
+                <div class="timeline-date">
+                  <span class="year-end"><%= end ?? 'Present' %></span>
+                  <% if (String(start) !== String(end ?? 'Present')) { %>
+                    <span class="year-sep">–</span>
+                    <span class="year-start"><%= start %></span>
+                  <% } %>
+                </div>
+                <div class="timeline-rail"><span class="timeline-dot timeline-dot--company"></span></div>
+                <div class="timeline-content">
+                  <h3 class="employer"><%= job.employer %></h3>
+                </div>
+              </div>
+
+              <% jobs.forEach(function(pos, idx) { %>
+                <% let isLastPos = idx === jobs.length - 1; %>
+                <article class="timeline-item timeline-item--sub print-no-break-inside<%= pos.collapsed ? ' timeline-item--collapsed' : '' %><%= isLastPos ? ' timeline-item--group-end' : '' %>">
+                  <div class="timeline-date timeline-date--empty"></div>
+                  <div class="timeline-rail"><span class="timeline-dot timeline-dot--sub"></span></div>
+                  <div class="timeline-content">
+                    <div class="position-header">
+                      <h4 class="position"><%= pos.position %></h4>
+                      <span class="position-date"><%= pos.start === pos.end ? pos.start : `${pos.start} – ${pos.end ?? 'Present'}` %></span>
+                    </div>
+                    <% if (!pos.collapsed) { %>
+                      <div class="body">
+                        <%- pos.what ? md(pos.what) : '' %>
+                        <%- pos.details ? md(pos.details) : '' %>
+                      </div>
+                    <% } else if (pos.what || pos.details) { %>
+                      <div class="body">
+                        <details>
+                          <summary>Details</summary>
+                          <%- pos.what ? md(pos.what) : '' %>
+                          <%- pos.details ? md(pos.details) : '' %>
+                        </details>
+                      </div>
+                    <% } %>
+                  </div>
+                </article>
+              <% }); %>
+            <% } else { %>
+              <article
+                id="<%= `${job.employer}-${start}-${end ?? ''}-${job.position ?? ''}`.replace(/ /g, '_') %>"
+                class="timeline-item timeline-item--company print-no-break-inside<%= allCollapsed ? ' timeline-item--collapsed' : '' %>"
+              >
+                <div class="timeline-date">
+                  <span class="year-end"><%= end ?? 'Present' %></span>
+                  <% if (String(start) !== String(end ?? 'Present')) { %>
+                    <span class="year-sep">–</span>
+                    <span class="year-start"><%= start %></span>
+                  <% } %>
+                </div>
+                <div class="timeline-rail"><span class="timeline-dot timeline-dot--company"></span></div>
+                <div class="timeline-content">
+                  <h3 class="employer"><%= job.employer %></h3>
+                  <% if (job.position) { %>
+                    <div class="position"><%= job.position %></div>
+                  <% } %>
+                  <% if (!job.collapsed) { %>
+                    <div class="body">
+                      <%- job.what ? md(job.what) : '' %>
+                      <%- job.details ? md(job.details) : '' %>
+                    </div>
+                  <% } else if (job.what || job.details) { %>
+                    <div class="body">
+                      <details>
+                        <summary>Details</summary>
+                        <%- job.what ? md(job.what) : '' %>
+                        <%- job.details ? md(job.details) : '' %>
+                      </details>
+                    </div>
+                  <% } %>
+                </div>
+              </article>
+            <% } %>
+          <% }); %>
+
+          <article id="education" class="timeline-item timeline-item--company timeline-item--education print-no-break-inside">
+            <div class="timeline-date">
+              <span class="year-end"><%= eduEnd ?? eduStart %></span>
+              <% if (eduEnd && eduStart !== eduEnd) { %>
+                <span class="year-sep">–</span>
+                <span class="year-start"><%= eduStart %></span>
+              <% } %>
+            </div>
+            <div class="timeline-rail"><span class="timeline-dot timeline-dot--company"></span></div>
+            <div class="timeline-content">
+              <h3 class="employer"><%= edu.who %></h3>
+              <div class="position"><%= edu.what %></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <div class="closing-grid print-no-break-inside">
+        <section id="languages" class="languages">
+          <header>
+            <h2>Languages</h2>
+          </header>
+          <div class="lang-list">
+            <% languages.forEach(function(lang) { %>
+              <div class="lang-item">
+                <div class="lang-heading">
+                  <strong><%= lang.which %></strong>
+                  <span class="lang-level">— <%= lang.level %></span>
+                </div>
+                <% if (lang.titles) { %>
+                  <div class="lang-details">
+                    <% lang.titles.forEach(function(title) { %>
+                      <div><%= title %></div>
+                    <% }); %>
+                  </div>
                 <% } %>
               </div>
             <% }); %>
-          </article>
-        <% }); %>
-      </section>
-      <section id="education" class="education print-no-break-inside">
-        <header>
-          <h2>Education</h2>
-        </header>
-        <article class="header-3el">
-          <div class="from"><%= edu.who %></div>
-          <div class="title"><%= edu.what %></div>
-          <div class="date"><%= edu.when %></div>
-        </article>
-      </section>
-      <section id="languages" class="languages print-no-break-inside">
-        <header>
-          <h2>Languages</h2>
-        </header>
-        <% languages.forEach(function(lang) { %>
-          <div class="header-3el">
-            <div class="name"><%= lang.which %></div>
-            <div class="level"><%= lang.level %></div>
-            <% if (lang.titles) { %>
-              <div>
-                <% lang.titles.forEach(function(title) { %> <%= title %><br />
-                <% }); %>
-              </div>
-            <% } %>
           </div>
-        <% }); %>
-      </section>
-      <section id="other" class="other print-no-break-inside">
-        <header>
-          <h2>Additional information</h2>
-        </header>
-        <article class="body">
-          <%- md(other) %>
-        </article>
-      </section>
+        </section>
+
+        <section id="other" class="other">
+          <header>
+            <h2>Additional information</h2>
+          </header>
+          <div class="body">
+            <%- md(other) %>
+          </div>
+        </section>
+      </div>
     </div>
     <footer class="print-no-break-inside">
       <p>
