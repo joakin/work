@@ -5,7 +5,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 import ejs from "ejs";
-import yaml from "js-yaml";
+import { load as loadYaml } from "js-yaml";
 import { parse as md } from "marked";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -14,7 +14,7 @@ const cvPath = join(root, "cv/cv.yaml");
 const templatePath = join(root, "cv/cv.ejs");
 const outputPath = join(root, htmlPath);
 
-const data = yaml.load(fs.readFileSync(cvPath, "utf8"));
+const data = loadYaml(fs.readFileSync(cvPath, "utf8"));
 
 if (!isRecord(data)) {
   throw new Error("Expected cv/cv.yaml to contain a YAML object.");
