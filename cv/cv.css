@@ -246,12 +246,12 @@ details summary {
   flex: 1;
 }
 
-.header-3el> :last-child {
+.header-3el> :nth-child(3) {
   font-style: italic;
 }
 
 .personal-information article {
-  columns: 2;
+  columns: 2 260px;
 }
 
 .tech .table-headers {
