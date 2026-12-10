@@ -69,12 +69,19 @@
           </div>
         </article>
       </section>
+      <%
+      let startYears = work
+        .flatMap((job) => (job.positions ? job.positions.map((p) => p.start) : [job.start]))
+        .filter((y) => typeof y === 'number');
+      let earliestYear = Math.min(...startYears);
+      let experienceYears = Math.floor((new Date().getFullYear() - earliestYear) / 5) * 5;
+      %>
       <section id="current-situation" class="current-situation">
         <header>
           <h2>Summary</h2>
         </header>
         <article class="body">
-          <%- md(intro) %>
+          <%- md(intro.replace(/\{\{experienceYears\}\}/g, String(experienceYears))) %>
         </article>
       </section>
 
