@@ -1,0 +1,136 @@
+pageTitle: CV Joaquin Oltra (Engineering Management)
+
+intro: |
+  I am an **Engineering Manager** and **Technical Leader** with
+  {{experienceYears}}+ years of experience. I managed a 6-engineer platform
+  team at Wikimedia (1.5B unique devices), led a 6–7 person Trust & Safety team
+  as Staff Tech Lead, and grew a frontend engineering team from 1 to 6 at EUIPO.
+
+  As a manager I provide clear direction, trust, and autonomy so engineers can
+  deliver on organizational goals while growing their careers. Over the past
+  few years I stayed hands-on at lean startups, pairing cross-functional
+  leadership with modern delivery across AI tooling, web, and platform
+  engineering.
+
+workOverrides:
+  animal-coders:
+    what: |
+      Building and operating independent web applications, developer tools, and
+      games end-to-end.
+    details: |
+      * [Lucero](https://lucero.animalcoders.com): Clinical tutoring and knowledge assistant PWA for medical specialists grounded in authoritative sources
+      * [Plumb](https://plumb.animalcoders.com): Cross-device Git review web app for inspecting diffs, browsing repos, and anchored code feedback
+      * [Parquecito](https://parquecito.animalcoders.com): 1–4 player local co-op platformer built in C and Raylib for children and families
+      * **Alma:** Small, self-hosted systems programming language compiling to readable C
+
+  routine:
+    what: |
+      Remote. Engineer on a very small YC startup team building a web and
+      desktop productivity and knowledge-management app (Vue, TypeScript,
+      Electron, ProseMirror, SASS, OCaml) with high agency and end-to-end
+      ownership across product, quality, and user feedback.
+    details: |
+      * **Owned the MCP integration end-to-end** (leadership, architecture, and implementation), building a Streamable HTTP MCP server connecting Routine to AI clients and upgrading it to the stateless v2 protocol.
+      * **Established engineering quality and velocity systems**, building a Playwright browser and visual-regression testing framework with CI checks, QA coverage, and practical guidelines for human developers and AI agents.
+      * **Led toolchain modernization and production reliability**, migrating from Vue CLI to Vite and ESM (resolving hundreds of TypeScript errors), strengthening boundary type safety, and adding Sentry observability and macOS packaging/signing.
+      * **Delivered core product initiatives autonomously** (ProseMirror block editor, AI assistant/agent workflows) while working directly with users to triage bugs, escalate issues, ship fixes, and record product demos.
+
+  vendr:
+    what: |
+      Remote. Frontend engineer in the Activation team providing informal
+      technical leadership across product delivery, cross-team contracts, and
+      frontend architecture (Elm, JS, CSS).
+    details: |
+      * **Drove technical planning and cross-team alignment**, authoring technical specifications for product initiatives, defining API contracts with backend teams, and decomposing roadmaps into actionable team work.
+      * **Partnered with the Frontend Architecture group** to build shared design system foundations, improve application-wide frontend architecture, and remove large amounts of unused code.
+      * **Delivered activation and monetization initiatives** including tiered free trials with role-based access controls, step-by-step account onboarding, Buyer Guides, and collapsible mobile-friendly navigation.
+
+  wikimedia-tech-lead:
+    position: Staff Software Engineer, Tech Lead
+    what: |
+      Remote. Tech lead for a 6–7 person engineering team in
+      [Trust and Safety Tools][tstteam], owning technical direction, roadmap
+      planning, and cross-organization alignment.
+
+      [tstteam]: https://www.mediawiki.org/wiki/Trust_and_Safety_Tools
+    details: |
+      * **Owned technical roadmaps and architecture RFCs**, leading feasibility research and breaking ambiguous product goals into actionable engineering plans for sensitive, high-impact initiatives including the [Safety Survey][safesur] and [Private Incident Reporting System][pirs].
+      * **Aligned plans across departments and stakeholders**, partnering closely with Product, Engineering Managers, Tech Leads, the Platform team, Trust & Safety, Legal, and Security to coordinate dependencies, privacy constraints, and delivery milestones.
+      * **Established sustainable team execution**, collaboratively designing Kanban workflows, team norms, and operational documentation.
+      * **Mentored and onboarded engineers** into the organization and codebase, and trained teammates on MediaWiki QuickSurveys deployment and operational procedures.
+
+      [safesur]: https://meta.wikimedia.org/wiki/Community_Safety
+      [pirs]: https://meta.wikimedia.org/wiki/Private_Incident_Reporting_System
+
+  wikimedia-devadv:
+    what: |
+      Remote. Staff Developer Advocate in the [Developer Advocacy team][devadv],
+      leading cross-team technical migrations, developer research, and
+      community programs supporting [Wikimedia Cloud Services][wmcsteam].
+
+      [devadv]: https://www.mediawiki.org/wiki/Developer_Advocacy
+      [wmcsteam]: https://www.mediawiki.org/wiki/Wikimedia_Cloud_Services_team
+    details: |
+      * **Informed annual department planning with user research**, running, analyzing, and publishing the [Cloud Services Annual Survey][survey] (2019–2020) to guide team roadmaps.
+      * **Coordinated high-impact infrastructure transitions** such as the [Wiki Replicas database cluster replacement][wikireplicas], aligning engineering teams and external technical communities through documentation, migration examples, and rollout communications.
+      * **Led cross-community programs and data-driven outreach**, co-organizing the [2020 Coolest Tool Award][2020cta] and [Wikimedia Hackathon 2021][hack21] and prioritizing outreach workshops based on research data.
+
+      [2020cta]: https://meta.wikimedia.org/wiki/Coolest_Tool_Award/2020
+      [hack21]: https://www.mediawiki.org/wiki/Wikimedia_Hackathon_2021
+      [survey]: https://meta.wikimedia.org/wiki/Research:Cloud_Services_Annual_Survey
+      [wikireplicas]: https://wikitech.wikimedia.org/wiki/News/2020_Wiki_Replicas_Redesign
+
+  wikimedia-em:
+    what: |
+      Remote. Engineering Manager of the 6-engineer [Wikimedia Product
+      Infrastructure](https://www.mediawiki.org/wiki/Wikimedia_Product/Wikimedia_Product_Infrastructure_team)
+      team, owning platform services supporting Wikipedia's mobile apps and web
+      experiences.
+    details: |
+      * **Managed and grew a remote team of 6 engineers**, setting annual and quarterly goals, running hiring and career development, and fostering high trust and autonomy in a distributed, collaborative environment; also partnered on hiring for other engineering teams.
+      * **Coordinated priorities across teams and departments**, working regularly with peer Engineering Managers, Product Managers, Design, Android, iOS, and Mobile Web teams as well as the Infrastructure and Platform departments.
+      * **Owned high-scale production APIs and backend services**, delivering [Page Content Service REST APIs][pcs] serving 1.5 billion unique devices and 2 billion monthly requests alongside [Reading Lists][rl], [PDF rendering][proton], and [Wikipedia Maps][maps].
+      * **Planned and resourced a cross-department [data engineering initiative][buod]** to provide shared tooling and libraries for product teams across the department.
+      * **Shaped organization-wide API strategy** as a member of the 6-person Program Committee and API requirements session co-leader at [Wikimedia Technical Conference 2018][techconf].
+
+      [pcs]: https://www.mediawiki.org/wiki/Page_Content_Service
+      [rl]: https://www.mediawiki.org/wiki/Reading/Reading_List_Service
+      [proton]: https://www.mediawiki.org/wiki/Proton
+      [maps]: https://www.mediawiki.org/wiki/Wikimedia_Maps
+      [buod]: https://meta.wikimedia.org/wiki/Wikimedia_Foundation_Annual_Plan/2018-2019/Audiences#Outcome_3:_Data_collection
+      [techconf]: https://www.mediawiki.org/wiki/Wikimedia_Technical_Conference/2018
+
+  wikimedia-senior-swe:
+    what: |
+      Remote. Senior engineer on the [Mobile Web team][moweb] building mobile
+      Wikipedia (~60% of Wikipedia's traffic: [9.5B monthly
+      pageviews][pageviews] across [1.5B monthly unique devices][devices]).
+
+      [moweb]: https://www.mediawiki.org/wiki/Readers/Web/Team
+      [devices]: https://stats.wikimedia.org/#/all-wikipedia-projects/reading/unique-devices/normal|line|2-year|~total|monthly
+      [pageviews]: https://stats.wikimedia.org/#/all-projects/reading/total-page-views/normal|bar|2-year|access~mobile-web|monthly
+    details: |
+      * **Led and planned [technical architecture modernization][tip]** to pay down technical debt alongside product delivery goals.
+      * **Drove data-backed performance initiatives**, producing content loading [research and analysis][analysis] (presented at [WikiDev Summit][wdspreso]) that guided [lazy loading images][lli1] and [references][].
+      * **Shipped [Page Previews][pp]** ([overview][pp1], [docs][pp2]) for Desktop Wikipedia, serving 1.5B unique devices and 2B monthly requests.
+
+      [analysis]: https://chimeces.com/loot-content-analysis/
+      [wdspreso]: https://www.youtube.com/watch?v=SOMN8Q__iiE
+      [lli1]: https://diff.wikimedia.org/2016/09/19/mobile-web-improvements/
+      [references]: https://www.mediawiki.org/wiki/Reading/Web/Projects/Performance/Lazy_loading_references
+      [pp]: https://www.mediawiki.org/wiki/Page_Previews
+      [pp1]: https://diff.wikimedia.org/2018/04/17/wikipedia-page-previews/
+      [pp2]: https://diff.wikimedia.org/2018/05/09/page-previews-documentation/
+      [tip]: https://www.mediawiki.org/wiki/Reading/Web/Projects/Invest_in_the_MobileFrontend_%26_MinervaNeue_frontend_architecture
+
+  euipo:
+    collapsed: false
+    what: |
+      Founded and grew the frontend engineering team from 1 to 6 engineers,
+      establishing the frontend architecture, design system, corporate
+      framework, and web engineering training for EUIPO's
+      [eSearch](https://euipo.europa.eu/eSearch/) and
+      [public portal](https://www.euipo.europa.eu/en). The architecture and
+      setup were later replicated across multiple teams in the organization
+      while I continued leading the core frontend team and base systems.
+    details: ""

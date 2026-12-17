@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <title>CV Joaquin Oltra</title>
+    <title><%= typeof pageTitle !== 'undefined' && pageTitle ? pageTitle : 'CV Joaquin Oltra' %></title>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link type="text/css" rel="stylesheet" media="all" href="normalize.css" />
-    <link type="text/css" rel="stylesheet" media="all" href="cv.css" />
+    <link type="text/css" rel="stylesheet" media="all" href="<%= assetBase %>normalize.css" />
+    <link type="text/css" rel="stylesheet" media="all" href="<%= assetBase %>cv.css" />
     <script>
       function openDetails() {
         document.querySelectorAll("details").forEach(e => {
@@ -21,7 +21,7 @@
   </head>
   <body>
     <header>
-      <a href="https://chimeces.com/work/cv/">Web</a>
+      <a href="<%= webUrl %>">Web</a>
       <span class="sep">·</span>
       <a href="cv.pdf">PDF</a>
       <span class="sep">·</span>
@@ -37,12 +37,12 @@
     <div id="container">
       <header class="main">
         <h1><%= fullName %></h1>
-        <img src="<%= photo %>" alt="<%= fullName %>" class="photo" />
+        <img src="<%= assetBase %><%= photo %>" alt="<%= fullName %>" class="photo" />
       </header>
       <section id="personal-information" class="personal-information">
         <article>
           <div class="kv github">
-            <label><img src="./img/github.svg" alt="GitHub" width="20" height="20" /></label>
+            <label><img src="<%= assetBase %>img/github.svg" alt="GitHub" width="20" height="20" /></label>
             <span><a href="https://github.com/<%= github %>">@<%= github %></a></span>
           </div>
           <% if (typeof website !== 'undefined' && website) { %>
@@ -50,6 +50,14 @@
               <label>Website</label>
               <span><a href="https://<%= website %>"><%= website %></a></span>
             </div>
+          <% } %>
+          <% if (typeof extraLinks !== 'undefined' && Array.isArray(extraLinks)) { %>
+            <% extraLinks.forEach(function(link) { %>
+              <div class="kv<%= link.className ? ' ' + link.className : '' %>">
+                <label><%= link.label %></label>
+                <span><a href="<%= link.url %>"><%= link.text %></a></span>
+              </div>
+            <% }); %>
           <% } %>
           <div class="kv email">
             <label>Email</label>
@@ -84,6 +92,19 @@
           <%- md(intro.replace(/\{\{experienceYears\}\}/g, String(experienceYears))) %>
         </article>
       </section>
+
+      <% if (typeof beforeExperience !== 'undefined' && Array.isArray(beforeExperience)) { %>
+        <% beforeExperience.forEach(function(sec) { %>
+          <section id="<%= sec.id %>" class="extra-section print-no-break-inside">
+            <header>
+              <h2><%= sec.title %></h2>
+            </header>
+            <article class="body">
+              <%- md(sec.body) %>
+            </article>
+          </section>
+        <% }); %>
+      <% } %>
 
       <%
       let eduParts = edu.when.split(/\s*[-–]\s*/);
@@ -205,6 +226,19 @@
         </div>
       </section>
 
+      <% if (typeof afterExperience !== 'undefined' && Array.isArray(afterExperience)) { %>
+        <% afterExperience.forEach(function(sec) { %>
+          <section id="<%= sec.id %>" class="extra-section">
+            <header>
+              <h2><%= sec.title %></h2>
+            </header>
+            <article class="body">
+              <%- md(sec.body) %>
+            </article>
+          </section>
+        <% }); %>
+      <% } %>
+
       <div class="closing-grid print-no-break-inside">
         <section id="languages" class="languages">
           <header>
@@ -246,7 +280,7 @@
       </p>
       <p>
         To learn more visit the online version at
-        <a href="https://chimeces.com/work/cv/">chimeces.com/work/cv</a> or check
+        <a href="<%= webUrl %>"><%= webDisplayUrl %></a> or check
         the underlying source at the
         <a href="https://github.com/joakin/work">GitHub repo</a>.
       </p>

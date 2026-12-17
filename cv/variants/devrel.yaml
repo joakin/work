@@ -1,0 +1,133 @@
+pageTitle: CV Joaquin Oltra (Developer Advocacy)
+
+intro: |
+  I am a **Developer Advocate** and **Software Engineer** with
+  {{experienceYears}}+ years of industry experience. I bridge hands-on
+  engineering credibility (across AI integrations like MCP, APIs, developer
+  tools, and web architecture) with community building, developer experience
+  (DX), technical writing, and public education.
+
+  Across Wikimedia and lean startups, I have led global developer events and
+  hackathons, run quantitative developer research to shape product roadmaps,
+  guided technical communities through breaking infrastructure migrations, and
+  worked directly with users to close the loop between real-world feedback and
+  shipping product.
+
+workOverrides:
+  animal-coders:
+    what: |
+      Building independent developer tools, AI applications, and technical
+      educational content with full product and community ownership.
+    details: |
+      * **[Plumb](https://plumb.animalcoders.com):** Cross-device Git code-review web app and local agent built for reviewing AI-agent code, with agent-ready onboarding documentation ([`/llms.txt`](https://plumb.animalcoders.com/llms.txt))
+      * **Technical Video & Education:** Produced deep-dive systems programming walkthroughs on YouTube, including an analysis of [Jonathan Blow's `Flat_Pool.jai` virtual memory allocator](https://www.youtube.com/watch?v=IHat13NUqLo) (25K+ views) and [sum types with C macros](https://www.youtube.com/watch?v=FNGrjyE0aWk) ([companion repo](https://github.com/joakin/c-sum-types))
+      * **[Lucero](https://lucero.animalcoders.com):** Citation-grounded clinical tutoring and knowledge assistant PWA for medical specialists
+      * **[Parquecito](https://parquecito.animalcoders.com):** Friendly 1–4 player local co-op platformer built in C and Raylib for young children and families
+      * **Alma:** Small, self-hosted systems programming language compiling to readable C
+
+  routine:
+    what: |
+      Remote. Engineer on a very small YC startup team building a web and
+      desktop productivity and AI knowledge-management app (Vue, TypeScript,
+      Electron, ProseMirror, OCaml), wearing many hats across developer
+      integrations, user engagement, demos, and product delivery.
+    details: |
+      * **Owned the [MCP server integration](https://routine.co/plugins/mcp) end-to-end** (leadership, architecture, and implementation), building a Streamable HTTP MCP server upgraded to stateless v2 that connects Routine to external AI clients and powers third-party developer tooling.
+      * **Led direct user and community coordination**, speaking with users to gather feedback, triaging and fixing bugs, escalating edge cases, closing the loop once fixes shipped, and recording product demo videos for Routine and the Routine channel.
+      * **Improved developer and agent experience**, creating a Playwright browser and visual-regression testing framework with CI checks and clear guides for both human engineers and AI agents.
+      * **Shipped core product and platform foundations**, including a ProseMirror block-based editor, AI assistant/agent workflows, Vite/ESM build modernization, and stronger TypeScript boundary safety.
+
+  vendr:
+    what: |
+      Remote. Frontend engineer in the Activation team focused on
+      self-serve user onboarding, activation workflows, and cross-team frontend
+      architecture (Elm, JS, CSS).
+    details: |
+      * **Built self-serve onboarding and activation journeys** (step-by-step account setup, in-product onboarding guides with real-time alerts, Buyer Guides, and role-based tiered free trials) to reduce friction for new users.
+      * **Coordinated across product and engineering teams**, authoring technical specifications and API contracts with backend teams and partnering with the Frontend Architecture group on shared design systems and maintainability.
+
+  wikimedia-tech-lead:
+    position: Staff Software Engineer, Tech Lead
+    what: |
+      Remote. Tech lead for a 6–7 person engineering team in
+      [Trust and Safety Tools][tstteam], coordinating technical delivery with
+      community-facing teams and cross-organization stakeholders.
+
+      [tstteam]: https://www.mediawiki.org/wiki/Trust_and_Safety_Tools
+    details: |
+      * **Aligned sensitive community-safety initiatives across stakeholders**, authoring technical roadmaps and RFCs and partnering with Product, Design, Platform, Trust & Safety, Legal, and Security on the [Safety Survey][safesur] and [Private Incident Reporting System][pirs].
+      * **Enabled engineers through onboarding, documentation, and training**, codifying team Kanban norms and training teammates on MediaWiki QuickSurveys deployment and operations.
+
+      [safesur]: https://meta.wikimedia.org/wiki/Community_Safety
+      [pirs]: https://meta.wikimedia.org/wiki/Private_Incident_Reporting_System
+
+  wikimedia-devadv:
+    what: |
+      Remote. Staff Developer Advocate in the [Developer Advocacy team][devadv]
+      supporting [Wikimedia Cloud Services][wmcsteam] and the global Wikimedia
+      tool developer community.
+
+      [devadv]: https://www.mediawiki.org/wiki/Developer_Advocacy
+      [wmcsteam]: https://www.mediawiki.org/wiki/Wikimedia_Cloud_Services_team
+    details: |
+      * **Co-organized and produced the [2020 Coolest Tool Award][2020cta]** ([ceremony recording][ctavid], [recap][ctarecap]) with a 7-person community committee, building multilingual nomination workflows, visual branding/badges, video production, and global community communications.
+      * **Co-organized [Wikimedia Hackathon 2021][hack21]** ([recap][hackrecap]) as part of the 7-person coordination team, architecting remote streaming and virtual venue workflows, co-facilitating Newcomers Q&A, and leading sessions on tool co-maintenance and Cloud Services feedback (plus a developer-journey session at [Wikimania 2021 Hackathon][wm21]).
+      * **Owned quantitative Developer Experience research**, running, analyzing, and publishing the [Cloud Services Annual Surveys][survey] (2019–2020; sent to 1,800+ Toolforge & Cloud VPS developers, 46 custom visualizations) to inform annual platform roadmaps.
+      * **Guided communities through breaking infrastructure migrations**, authoring primary [migration documentation][wikireplicas], running early-adopter testing, auditing cross-DB SQL query impact, and supporting developers through the Wiki Replicas cluster replacement.
+      * **Led data-driven outreach, workshops, and technical writing**, teaching a recorded 90-minute [Python bots workshop][botvid] for [Small Wiki Toolkits South Asia][botwork], recording a [Toolforge deployment tutorial][tfvid], and publishing community and roadmap posts on [Wikimedia Diff][diff].
+
+      [2020cta]: https://meta.wikimedia.org/wiki/Coolest_Tool_Award/2020
+      [ctavid]: https://www.youtube.com/watch?v=zYM4k_LD_9w
+      [ctarecap]: https://diff.wikimedia.org/2021/01/14/2020-coolest-tool-awards-thank-you-for-the-tools-2/
+      [hack21]: https://www.mediawiki.org/wiki/Wikimedia_Hackathon_2021
+      [hackrecap]: https://diff.wikimedia.org/2021/06/30/alone-together-wikimedia-hackathon-2021/
+      [wm21]: https://wikimania.wikimedia.org/wiki/2021:Hackathon/Schedule
+      [survey]: https://meta.wikimedia.org/wiki/Research:Cloud_Services_Annual_Survey
+      [wikireplicas]: https://wikitech.wikimedia.org/wiki/News/2020_Wiki_Replicas_Redesign
+      [botwork]: https://meta.wikimedia.org/wiki/Small_wiki_toolkits/South_Asia/Workshops#Bots_workshop
+      [botvid]: https://www.youtube.com/watch?v=RmuJAPFv0zw
+      [tfvid]: https://www.youtube.com/watch?v=OIH_Mh5qJYs
+      [diff]: https://diff.wikimedia.org/author/joaquin-oltra-hernandez/
+
+  wikimedia-em:
+    what: |
+      Remote. Engineering Manager of the 6-engineer [Wikimedia Product
+      Infrastructure](https://www.mediawiki.org/wiki/Wikimedia_Product/Wikimedia_Product_Infrastructure_team)
+      team, bringing deep platform-API and organizational empathy to developer
+      ecosystems.
+    details: |
+      * **Owned production APIs and platform services** ([Page Content Service][pcs] serving 1.5B unique devices and 2B monthly requests, [Reading Lists][rl], [PDF rendering][proton], [Maps][maps]), coordinating across Android, iOS, Mobile Web, Infrastructure, and Platform teams.
+      * **Shaped Wikimedia's technical community agenda** as a member of the 6-person Program Committee for [Wikimedia Technical Conference 2018][techconf], co-leading the API requirements session and facilitating platform architecture discussions.
+
+      [pcs]: https://www.mediawiki.org/wiki/Page_Content_Service
+      [rl]: https://www.mediawiki.org/wiki/Reading/Reading_List_Service
+      [proton]: https://www.mediawiki.org/wiki/Proton
+      [maps]: https://www.mediawiki.org/wiki/Wikimedia_Maps
+      [techconf]: https://www.mediawiki.org/wiki/Wikimedia_Technical_Conference/2018
+
+  wikimedia-senior-swe:
+    what: |
+      Remote. Senior engineer on the [Mobile Web team][moweb] building mobile
+      Wikipedia (~60% of traffic: [9.5B monthly pageviews][pageviews] across
+      [1.5B unique devices][devices]).
+
+      [moweb]: https://www.mediawiki.org/wiki/Readers/Web/Team
+      [devices]: https://stats.wikimedia.org/#/all-wikipedia-projects/reading/unique-devices/normal|line|2-year|~total|monthly
+      [pageviews]: https://stats.wikimedia.org/#/all-projects/reading/total-page-views/normal|bar|2-year|access~mobile-web|monthly
+    details: |
+      * **Presented [Next Generation Content Loading and Routing][wdspreso]** at Wikimedia Developer Summit 2016 based on [content loading performance research][analysis], informing lazy-loading projects across mobile Wikipedia.
+      * **Authored a [5-part engineering blog series][phame]** documenting frontend bundling, minification, and testing architecture for Desktop [Page Previews][pp] (1.5B unique devices, 2B monthly requests).
+
+      [analysis]: https://chimeces.com/loot-content-analysis/
+      [wdspreso]: https://www.youtube.com/watch?v=SOMN8Q__iiE
+      [phame]: https://phabricator.wikimedia.org/phame/post/view/93/extension_popups_page_previews_front-end_tooling/
+      [pp]: https://www.mediawiki.org/wiki/Page_Previews
+
+afterExperience:
+  - id: speaking-writing-community
+    title: Selected Speaking, Writing & Community
+    body: |
+      * **Talks & Workshops:** *[Next Generation Content Loading and Routing](https://www.youtube.com/watch?v=SOMN8Q__iiE)* (Wikimedia Developer Summit 2016, [slides](https://upload.wikimedia.org/wikipedia/commons/c/cf/Paradigm.pdf)) · *[Small Wiki Toolkits South Asia: Bots Workshop](https://www.youtube.com/watch?v=RmuJAPFv0zw)* (90-min recorded Pywikibot workshop, 2021) · *[Diving into ClojureScript](https://slides.com/joakino/diving-into-clojurescript)* (FutureJS Barcelona 2014 workshop, 10K+ slide views, [exercises](https://github.com/joakin/diving-into-clojurescript-exercises), [browser REPL](https://github.com/joakin/cljs-browser-repl))
+      * **Technical Video:** *[Learning from Jonathan Blow's Flat_Pool.jai virtual memory allocator](https://www.youtube.com/watch?v=IHat13NUqLo)* (2026, 25K+ views) · *[Sum types with macros in C](https://www.youtube.com/watch?v=FNGrjyE0aWk)* (2026) · *[Deploy your first tool on Wikimedia Toolforge](https://www.youtube.com/watch?v=OIH_Mh5qJYs)* (2019)
+      * **Public Writing:** Wikimedia Diff ([archive](https://diff.wikimedia.org/author/joaquin-oltra-hernandez/)), including *[Digging deeper into Quarry](https://diff.wikimedia.org/2021/09/02/digging-deeper-into-quarry/)*, *[Alone together: Wikimedia Hackathon 2021](https://diff.wikimedia.org/2021/06/30/alone-together-wikimedia-hackathon-2021/)*, and *[2020 Coolest Tool Awards](https://diff.wikimedia.org/2021/01/14/2020-coolest-tool-awards-thank-you-for-the-tools-2/)* · *[Page Previews Front-End Tooling](https://phabricator.wikimedia.org/phame/post/view/93/extension_popups_page_previews_front-end_tooling/)* 5-part series (2018)
+      * **Community & Open Source:** Wikimedia Hackathon mentor/buddy (Lyon 2015, Mexico City 2015), showcase co-presenter (Barcelona 2018), and core organizer (2021) · Initiated *[ElmLove](https://discourse.elm-lang.org/t/elmlove-first-edition/5559)* on Elm Discourse (4.6K+ views, 396 likes) · Author of [`markdown-folder-to-html`](https://github.com/joakin/markdown-folder-to-html) (84K+ annual npm downloads, 126 GitHub stars) and [`elm-canvas`](https://github.com/joakin/elm-canvas) (168 GitHub stars)

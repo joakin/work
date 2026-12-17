@@ -18,7 +18,8 @@ intro: |
   effectively, while developing professionally and advancing their careers.
 
 work:
-  - employer: Animal Coders
+  - id: animal-coders
+    employer: Animal Coders
     start: 2026
     position: Founder, Independent Software Engineer
     what: |
@@ -31,7 +32,8 @@ work:
       * [Parquecito](https://parquecito.animalcoders.com) — Friendly 1–4 player local co-op platformer built in C and Raylib for young children and families
       * **Alma** — Small, self-hosted systems programming language that compiles to readable C
 
-  - employer: Routine (YC W21)
+  - id: routine
+    employer: Routine (YC W21)
     start: 2024
     end: 2026
     position: Staff Software Engineer, Frontend
@@ -46,7 +48,8 @@ work:
       * Expanded core product workflows by improving editor references and search, graph and canvas interactions, AI assistant and agent automation flows, task management, and AI conversation UX.
       * Improved desktop reliability by adding Sentry error reporting, fixing source-map uploads, and improving macOS packaging and signing.
       * Modernized the frontend and desktop toolchain by migrating from Vue CLI to Vite and ESM while updating testing, Electron builds, and SASS and resolving hundreds of TypeScript errors.
-  - employer: Vendr (YC S19)
+  - id: vendr
+    employer: Vendr (YC S19)
     start: 2023
     end: 2024
     position: Staff Software Engineer, Frontend
@@ -64,9 +67,11 @@ work:
       * Added subtle UI animations to improve navigation feedback and perceived responsiveness.
       * Identified and removed large amounts of unused code, improving maintainability and performance.
 
-  - employer: Wikimedia Foundation
+  - id: wikimedia
+    employer: Wikimedia Foundation
     positions:
-      - start: 2021
+      - id: wikimedia-tech-lead
+        start: 2021
         end: 2023
         position: Staff Software Engineer, Tech lead
         what: |
@@ -93,7 +98,8 @@ work:
           [safesur]: https://meta.wikimedia.org/wiki/Community_Safety
           [pirs]: https://meta.wikimedia.org/wiki/Private_Incident_Reporting_System
 
-      - start: 2020
+      - id: wikimedia-devadv
+        start: 2020
         end: 2021
         position: Staff Developer Advocate
         what: |
@@ -123,7 +129,8 @@ work:
           [survey]: https://meta.wikimedia.org/wiki/Research:Cloud_Services_Annual_Survey
           [wikireplicas]: https://wikitech.wikimedia.org/wiki/News/Wiki_Replicas_2020_Redesign
 
-      - start: 2018
+      - id: wikimedia-em
+        start: 2018
         end: 2020
         position: Software Engineering Manager
         what: |
@@ -153,7 +160,8 @@ work:
           [maps]: https://www.mediawiki.org/wiki/Wikimedia_Maps
           [buod]: https://meta.wikimedia.org/wiki/Wikimedia_Foundation_Annual_Plan/2018-2019/Audiences#Outcome_3:_Data_collection
 
-      - start: 2016
+      - id: wikimedia-senior-swe
+        start: 2016
         end: 2018
         position: Senior Software Engineer
         what: |
@@ -164,8 +172,8 @@ work:
           devices][devices]).
 
           [moweb]: https://www.mediawiki.org/wiki/Readers/Web/Team
-          [devices]: https://stats.wikimedia.org/v2/#/all-wikipedia-projects/reading/unique-devices/normal|line|2-year|~total|monthly
-          [pageviews]: https://stats.wikimedia.org/v2/#/all-projects/reading/total-page-views/normal|bar|2-year|access~mobile-web|monthly
+          [devices]: https://stats.wikimedia.org/#/all-wikipedia-projects/reading/unique-devices/normal|line|2-year|~total|monthly
+          [pageviews]: https://stats.wikimedia.org/#/all-projects/reading/total-page-views/normal|bar|2-year|access~mobile-web|monthly
 
         details: |
           Produced performance research and [analysis][] of the content and
@@ -179,16 +187,17 @@ work:
           Led and planned [technical improvement projects][tip] to reduce debt
           and modernize the codebase while working on Product's goals.
 
-          [analysis]: http://chimeces.com/loot-content-analysis/
+          [analysis]: https://chimeces.com/loot-content-analysis/
           [wdspreso]: https://www.youtube.com/watch?v=SOMN8Q__iiE
-          [lli1]: https://blog.wikimedia.org/2016/09/19/mobile-web-improvements/
+          [lli1]: https://diff.wikimedia.org/2016/09/19/mobile-web-improvements/
           [references]: https://www.mediawiki.org/wiki/Reading/Web/Projects/Performance/Lazy_loading_references
           [pp]: https://www.mediawiki.org/wiki/Page_Previews
-          [pp1]: https://blog.wikimedia.org/2018/04/17/wikipedia-page-previews/
-          [pp2]: https://blog.wikimedia.org/2018/05/09/page-previews-documentation/
+          [pp1]: https://diff.wikimedia.org/2018/04/17/wikipedia-page-previews/
+          [pp2]: https://diff.wikimedia.org/2018/05/09/page-previews-documentation/
           [tip]: https://www.mediawiki.org/wiki/Reading/Web/Projects/Invest_in_the_MobileFrontend_%26_MinervaNeue_frontend_architecture
 
-      - start: 2014
+      - id: wikimedia-swe
+        start: 2014
         end: 2016
         position: Software Engineer
         collapsed: true
@@ -200,8 +209,8 @@ work:
           devices][devices]).
 
           [moweb]: https://www.mediawiki.org/wiki/Readers/Web/Team
-          [pageviews]: https://stats.wikimedia.org/v2/#/all-projects/reading/total-page-views/normal|bar|2-year|access~mobile-web|monthly
-          [devices]: https://stats.wikimedia.org/v2/#/all-wikipedia-projects/reading/unique-devices/normal|line|2-year|~total|monthly
+          [pageviews]: https://stats.wikimedia.org/#/all-projects/reading/total-page-views/normal|bar|2-year|access~mobile-web|monthly
+          [devices]: https://stats.wikimedia.org/#/all-wikipedia-projects/reading/unique-devices/normal|line|2-year|~total|monthly
         details: |
           Built several additional projects including a [Survey][qs] feature for
           MediaWiki, public and private reading lists.
@@ -215,7 +224,8 @@ work:
           [mx]: https://www.mediawiki.org/wiki/Reading/Mexico_Readers_Research
           [nr]: https://www.mediawiki.org/wiki/Reading/Web/Projects/New_Readers_2016-17_Q2
 
-  - employer: Freelance
+  - id: freelance
+    employer: Freelance
     start: 2013
     end: 2014
     position: Software Engineer, Web Developer
@@ -233,25 +243,25 @@ work:
         * Node.js backend APIs
           * Promises A+ for async (via bluebird.js)
 
-  - employer: OHIM
+  - id: euipo
+    employer: EUIPO (formerly OHIM)
     start: 2010
     end: 2013
     position: Senior Software Engineer
     collapsed: true
     what: |
-      Built a frontend team and worked on OHIM eSearch (JS web application) and
-      the new OHIM Website (public site and suite of web tools).
+      Built a frontend team and worked on EUIPO eSearch (JS web application) and
+      the new EUIPO Website (public site and suite of web tools).
     details: |
       ##### eSearch
 
-      Search engine for OHIM, I was involved in creating the single page
+      Search engine for EUIPO, I was involved in creating the single page
       application using JavaScript, CSS3 with LESS, Backbone. This application
       got to about 25KLOC of code.
 
-      * [Read more](http://chimeces.com/projects/2013/01/01/esearch/)
-      * [Website](https://oami.europa.eu/eSearch/)
+      * [Website](https://euipo.europa.eu/eSearch/)
 
-      ##### New OHIM website and suite of tools
+      ##### New EUIPO website and suite of tools
 
       New site and group of web tools, full redesign and layout using semantic
       HTML and modern CSS3 while maintaining graceful degradation and
@@ -259,8 +269,7 @@ work:
       live components and docs and different themes with a corporate framework
       to be used as a base in the site and tools.
 
-      * [Read more](http://chimeces.com/projects/2013/05/01/ohim-website/)
-      * [Website](https://oami.europa.eu/ohimportal/en/)
+      * [Website](https://www.euipo.europa.eu/en)
 
       ##### Activities and responsibilities
 
@@ -274,7 +283,8 @@ work:
       * Web dev structure and process setup
       * Help with Java w/ Spring development.
 
-  - employer: CESSER
+  - id: cesser
+    employer: CESSER
     start: 2010
     end: 2010
     position: Software Engineer, Web Developer
@@ -287,7 +297,8 @@ work:
       * JS, jQuery, and jQuery plugins
       * HTML and PHP templates
 
-  - employer: University of Alicante
+  - id: ua
+    employer: University of Alicante
     start: 2008
     end: 2010
     position: Software Engineer, Web Developer
@@ -311,7 +322,8 @@ work:
       Support for the teaching staff of a masters course, development and
       maintenance of the website.
 
-  - employer: Diario Informacion / Newspaper
+  - id: diario-informacion
+    employer: Diario Informacion / Newspaper
     start: 2006
     end: 2008
     position: Systems Administrator

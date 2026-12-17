@@ -14,4 +14,7 @@ npm run build
 npx nodemon -e ts,ejs,yaml,css -w . -w static/ --exec 'npm run build'
 ```
 
-Files are generated in a `static/` folder.
+Files are generated in `static/`:
+
+- Canonical CV: `cv/cv.yaml` → `static/cv/index.html` and `static/cv/cv.pdf`
+- Variants: `cv/variants/<slug>.yaml` (overrides merged onto `cv/cv.yaml`) → `static/cv/<slug>/index.html` and `static/cv/<slug>/cv.pdf`
